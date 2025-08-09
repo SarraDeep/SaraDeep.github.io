@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Live Radio</title>
+  <!-- Try to upgrade insecure requests (helps sometimes if stream is http) -->
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <style>
+    body{font-family:system-ui,Arial,Helvetica,sans-serif;background:#f3f4f6;color:#111;margin:32px}
+    .card{max-width:720px;margin:0 auto;padding:20px;border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(10,10,15,0.06)}
+    h1{margin:0 0 8px;font-size:1.3rem}
+    p{margin:0 0 16px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;border:1px solid #ddd;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Live Radio</h1>
+    <p>Click play to listen. If the stream doesn't start, use the "Open stream in new tab" link below.</p>
+
+
+    <p style="margin-top:14px;">
+      <!-- Fallback: open stream directly -->
+      <a class="btn" href="STREAM_URL_HERE" target="_blank" rel="noopener">Open stream in new tab</a>
+    </p>
+
+    <!-- Optional: VosCast iframe player (uncomment and replace host/port if you prefer)
+    <iframe width="300" height="60" frameborder="0" scrolling="no"
+      src="http://cdn.voscast.com/player/player.php?host=YOUR_HOST&port=YOUR_PORT"></iframe>
+    -->
+
+  </div>
+</body>
+</html>
